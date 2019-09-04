@@ -6,9 +6,7 @@
         user_id: 1,
         username: 'bcho',
         email: 'bcho@gmail.com',
-        img_url: "sdfsdf",
-        password_digest: 'sdlfkjsdf',
-        session_token: 'sdfklsjf',
+        img_url: "sdfsdf"
 
         report_count: 0
       }
