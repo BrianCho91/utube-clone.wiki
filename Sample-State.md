@@ -1,4 +1,4 @@
-```
+```js
 {
   entities: {
     users: {
@@ -14,9 +14,7 @@
         user_id: 2,
         username: 'coolboi777',
         email: 'c00boi777@gmail.com',
-        img_url: "sdfsdf",
-        password_digest: 'sdlfkjsdf',
-        session_token: 'sdfklsjf',
+        img_url: "sdfsdf"
 
         report_count: 40
       }
