@@ -10,17 +10,6 @@
         password_digest: 'sdlfkjsdf',
         session_token: 'sdfklsjf',
 
-        videos: [1, 2],
-        comments: [1, 2],
-        channel: 1,
-        subscriptions: [2],
-        received_messages: [2],
-        sent_messages: [1],
-        vid_likes: [1],
-        vid_dislikes: [3],
-        comment_likes: [1, 2],
-        comment_dislikes: [3],
-
         report_count: 0
       }
       2: {
@@ -30,17 +19,6 @@
         img_url: "sdfsdf",
         password_digest: 'sdlfkjsdf',
         session_token: 'sdfklsjf',
-
-        videos: [3],
-        comments: [3],
-        channel: 2,
-        subscriptions: [1],
-        received_messages: [1],
-        sent_messages: [2],
-        vid_likes: [1, 3],
-        vid_dislikes: [2],
-        comment_likes: [3, 2],
-        comment_dislikes: [1],
 
         report_count: 40
       }
@@ -56,10 +34,8 @@
         url: "video_url",
 
         likes_count: 2,
-        dislikes_count: 1,
+        dislikes_count: 1
 
-        comments: [1],
-        playlists: [1],
       }
     }
     comments: {
@@ -69,8 +45,7 @@
 
         user: 1,
         parent_comment: null,
-        child_comments: [2, 3],
-
+       
         likes_count: 2,
         dislikes_count: 1
       }
@@ -79,9 +54,8 @@
       1: {
         playlist_id: 1
         title: "hot mixtape v5",
-        creator: 1,
-        followers: [2, 3],
-        videos: [1, 2, 3, 4, 5],
+        creator: 1
+        
       }
     }
     channels: {
@@ -89,7 +63,7 @@
         channel_id: 1
         name: "bcho's channel",
         user: 1,
-        subscribers: [2, 3]
+        
       }
     }
     subscriptions: {
