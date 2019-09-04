@@ -1,4 +1,6 @@
-# uTube(name WIP), a Youtube clone, is a web application that allows users to upload and plays videos.
+# uTube(name WIP) 
+
+A Youtube clone, is a web application that allows users to upload and plays videos.
 
 
 * ## Video upload and playback
