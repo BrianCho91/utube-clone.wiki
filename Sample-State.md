@@ -34,7 +34,9 @@
         url: "video_url",
 
         likes_count: 2,
-        dislikes_count: 1
+        dislikes_count: 1,
+
+        playlist_id: 1
 
       }
     }
@@ -56,14 +58,20 @@
         title: "hot mixtape v5",
         creator: 1
         
+        or
+        
+        playlist_id: 1
+        user_id: 1,
+        ord?
+
       }
     }
     channels: {
       1: {
         channel_id: 1
         name: "bcho's channel",
-        user: 1,
-        
+        user: 1
+
       }
     }
     subscriptions: {
