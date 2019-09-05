@@ -1,4 +1,4 @@
-# MVP LIST
+# MVP List
 * ## Video upload and playback
 * ## Likes/dislikes for videos
 * ## Comments
