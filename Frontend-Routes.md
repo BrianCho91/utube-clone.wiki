@@ -1,10 +1,10 @@
 ## Frontend Routes
 
 * `Root`
-  * App
-    * NavBar
+  * `App`
+    * `NavBar`
     * (Main Component)
-    * Footer
+    * `Footer`
 
 ***
 Main Components
