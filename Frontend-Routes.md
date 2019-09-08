@@ -8,4 +8,17 @@
     * `Footer`
 
 ## `Main Components`
-
+* `/`
+  * `SidebarComponent`
+  * `VideosIndex`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/channel`
+  * `UserVideosIndex`
+* `/watch/videoId`
+  * `VideoComponent`
+  * `VideoIndex`
+  * `CommentForm`
+  * `CommentIndex`
