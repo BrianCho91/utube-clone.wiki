@@ -1,4 +1,7 @@
 # MVP List
+* ## New account creation, login, and guest/demo login
+* ## A production README (NB: check out the sample production README)
+* ## Hosting on Heroku
 * ## Video upload and playback
 * ## Likes/dislikes for videos
 * ## Comments
